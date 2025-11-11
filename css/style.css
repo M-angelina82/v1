@@ -1,0 +1,84 @@
+body {
+  background-color: #fffaf5;
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin: 0;
+}
+
+header {
+  background-color: #ff9966;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin: 10px 0;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.recipes {
+  text-align: center;
+  padding: 30px;
+}
+.recipes .card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  padding: 20px;
+  width: 250px;
+  margin: 15px;
+}
+.recipes .card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.recipes .card p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.recipes .card .add {
+  background-color: #ff9966;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.recipes .card .add:hover {
+  background-color: #ff7733;
+}
+.recipes .card .share {
+  background-color: #ffbb99;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.recipes .card .share:hover {
+  background-color: #ff9966;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ff9966;
+  color: white;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,99 @@
+$bg-color: #fffaf5;
+$accent-color: #ff9966;
+$accent-light: lighten($accent-color, 10%);
+$text-color: #333;
+$font-main: 16px;
+$font-large: 22px;
+
+
+@mixin button($color, $padding) {
+  background-color: $color;
+  color: white;
+  padding: $padding;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    background-color: darken($color, 10%);
+  }
+}
+
+
+body {
+  background-color: $bg-color;
+  font-family: Arial, sans-serif;
+  color: $text-color;
+  margin: 0;
+}
+
+
+header {
+  background-color: $accent-color;
+  color: white;
+  padding: 20px;
+  text-align: center;
+
+  nav {
+    ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+      margin: 10px 0;
+
+      li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}
+
+
+.recipes {
+  text-align: center;
+  padding: 30px;
+
+  .card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: inline-block;
+    padding: 20px;
+    width: 250px;
+    margin: 15px;
+
+    h3 {
+      font-size: $font-large;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: $font-main;
+      margin-bottom: 15px;
+    }
+
+    .add {
+      @include button($accent-color, 10px 20px);
+    }
+    .share {
+      @include button($accent-light, 10px 20px);
+    }
+  }
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: $accent-color;
+  color: white;
+}
